@@ -1,0 +1,11 @@
+{
+  "appId": "com.pulse.ai",
+  "appName": "PULSE AI",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
